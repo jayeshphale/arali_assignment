@@ -74,6 +74,11 @@ README.md
 3. Run `npm run dev` to start the frontend development server.
 4. Open the URL shown in the terminal, usually `http://localhost:5173`.
 
+## Live Demo
+
+- Frontend: https://arali-assignment.vercel.app/
+- Backend API: https://arali-assignment.onrender.com
+
 ## API Endpoints
 
 ### GET /customers
